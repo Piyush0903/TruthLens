@@ -1,0 +1,13 @@
+# Logs
+*.log
+npm-debug.log*
+
+node_modules
+
+# Environment variables — keep secrets out of git
+.env
+.env.local
+
+# Uploads folder contents
+uploads/*
+!uploads/.gitkeep

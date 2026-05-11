@@ -1,4 +1,53 @@
-node_modules
-dist
+# ─── Root (monorepo) ───────────────────────────────────────────────────────
+node_modules/
 .env
-uploads
+.env.local
+.env.*.local
+dist/
+dist-ssr/
+
+# ─── Server ────────────────────────────────────────────────────────────────
+server/node_modules/
+server/.env
+server/uploads/*
+!server/uploads/.gitkeep
+
+# ─── Client ────────────────────────────────────────────────────────────────
+client/node_modules/
+client/dist/
+client/dist-ssr/
+client/.env
+client/.env.local
+
+# ─── Python / Model ────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.eggs/
+model/__pycache__/
+model/vit-real-vs-fake/       # local training checkpoints
+model/*.pt
+model/*.bin
+model/*.safetensors
+
+# ─── OS / Editor ───────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# ─── Logs ──────────────────────────────────────────────────────────────────
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
